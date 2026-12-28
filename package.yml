@@ -3,13 +3,13 @@ description: 自托管的网站与在线服务可用性监控工具。
 homepage: https://github.com/louislam/uptime-kuma
 license: MIT
 locales:
-    en-US:
-        description: An easy-to-use self-hosted monitoring tool.
-        name: Uptime Kuma
-    zh-CN:
-        description: 自托管的网站与在线服务可用性监控工具。
-        name: Uptime Kuma
+  en-US:
+    description: An easy-to-use self-hosted monitoring tool.
+    name: Uptime Kuma
+  zh-CN:
+    description: 自托管的网站与在线服务可用性监控工具。
+    name: Uptime Kuma
 min_os_version: 1.5.0
 name: Uptime Kuma
 package: cloud.lazycat.app.uptime-kuma
-version: 2.5.13
+version: 2.5.14
