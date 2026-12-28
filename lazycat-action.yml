@@ -1,0 +1,60 @@
+build:
+    prepare:
+        mode: images
+    run_buildscript: false
+changelog:
+    git_url: https://github.com/louislam/uptime-kuma
+    mode: github-release
+images:
+    - delivery:
+        mode: lazycat
+      id: web
+      service: web
+      source: louislam/uptime-kuma:2
+      target: service
+project:
+    build_config: lzc-build.yml
+    output: dist/application.lpk
+    package_file: package.yml
+    root: .
+    target_arch: amd64
+source:
+    kind: git
+    select:
+        channel: stable
+        exclude_regex: (?i)(alpha|beta|rc|dev|preview|canary|nightly)
+        strategy: semver-tag
+        tag_regex: ^v?[0-9]+[.][0-9]+[.][0-9]+$
+    url: https://github.com/louislam/uptime-kuma
+state:
+    file: .lazycat-action.lock.yml
+stores:
+    official:
+        application:
+            brief: 自托管的网站与在线服务可用性监控工具。
+            description: Uptime Kuma 是一款易用的自托管监控工具。通过 Web 界面可创建并管理监控项、查看实时状态与历史可用性，并可配置状态页、通知、维护计划及系统设置。首次启动需要创建管理员账号，之后使用该账号登录。
+            keywords: 可用性监控,网站监控,自托管,状态页,通知,维护计划
+            language: zh
+            name: Uptime Kuma
+            screenshot_pc_files:
+                - screenshots/pc-1.png
+                - screenshots/pc-2.png
+            source: https://github.com/louislam/uptime-kuma
+            source_author: louislam
+            support_mobile: false
+            support_pc: true
+        changelog_locales:
+            - en
+        continue_if_newer_version: true
+        create_if_missing: true
+        enabled: true
+        retry:
+            enabled: true
+            initial_delay: 2s
+            max_attempts: 5
+            max_delay: 30s
+        skip_if_version_exists: true
+update:
+    allow_downgrade: false
+    strategy: publish
+version: 2
