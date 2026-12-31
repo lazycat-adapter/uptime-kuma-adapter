@@ -242,8 +242,8 @@ services:
       - /lzcapp/var/web:/app/data
     environment:
       - TZ=Asia/Shanghai
-    # upstream: louislam/uptime-kuma:2@sha256:42cb991ea7745dfe700576731794746bc625b7a694ebd2eb0c7e75cd3c120a2f
-    image: registry.lazycat.cloud/peter/louislam/uptime-kuma:33801fef03589c56
+    # upstream: louislam/uptime-kuma:2@sha256:b6e72ff74cc16cd94ed6c08437206d0bebda8e510efec2a18f8efc05f0aae244
+    image: registry.lazycat.cloud/peter/louislam/uptime-kuma:9a4ea9973351f432
     shm_size: 2gb
     user: "0:0"
 usage: 首次打开需在 /setup 创建管理员账号，之后在 /login 登录。监控数据、用户与配置持久化在容器的 /app/data（对应 /lzcapp/var/...）。公开状态页位于 /status/<slug>，Push 监控回调位于 /api/push/<token>。

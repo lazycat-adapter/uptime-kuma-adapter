@@ -1,23 +1,23 @@
 version: 2
 source:
     kind: git
-    version: 2.5.13
-    ref: refs/tags/2.5.13
-    revision: 949f45d0deb5a2d16631e8b4cf1c3e0ac25a8b05
-    tag: 2.5.13
-fingerprint: sha256:e7b25c69abfb539ef6bd3ce8d49a566870c1be21fb3951f7893f826201e762e3
-status: submitted
+    version: 2.5.14
+    ref: refs/tags/2.5.14
+    revision: 5cd15a390ba4d13e40f6d12a24ac7cc04fbaced0
+    tag: 2.5.14
+fingerprint: sha256:06944af7f4413b21bb4e3f0ae48e70e561895dd2e05e8ec13c61e7ed6d47a26a
+status: packaged
 images:
     - id: web
-      source_ref: louislam/uptime-kuma:2@sha256:42cb991ea7745dfe700576731794746bc625b7a694ebd2eb0c7e75cd3c120a2f
-      source_digest: sha256:42cb991ea7745dfe700576731794746bc625b7a694ebd2eb0c7e75cd3c120a2f
-      runtime_ref: registry.lazycat.cloud/peter/louislam/uptime-kuma:33801fef03589c56
+      source_ref: louislam/uptime-kuma:2@sha256:b6e72ff74cc16cd94ed6c08437206d0bebda8e510efec2a18f8efc05f0aae244
+      source_digest: sha256:b6e72ff74cc16cd94ed6c08437206d0bebda8e510efec2a18f8efc05f0aae244
+      runtime_ref: registry.lazycat.cloud/peter/louislam/uptime-kuma:9a4ea9973351f432
 application:
     package: cloud.lazycat.app.uptime-kuma
-    version: 2.5.14
-    lpk_sha256: 3dbb74c9c96c4e173ca74088b78c6102a216edc3c2c2a18f00b18eb4a4b68b37
-    changelog: "Upstream 2.5.14\n### \U0001F41E Bug Fixes\n- #8070 fix: correct SNMPv3 session and username persistence (Thanks @PSBsrl)\n\n### ⬆️ Security Fixes\n- #8293 #8226 #8201 chore: Update dependencies \n- [Docker] Update Chromium to reject the eMudhra cert (Mainly affected real browser monitors)"
-packaged_at: 2026-12-28T06:58:57.243637151Z
+    version: 2.5.15
+    lpk_sha256: a8e972ae8a1f978216d6341470c79860f3ac79099ee52960e89805702bce37ae
+    changelog: "Upstream 2.5.15\n### \U0001F41E Bug Fixes\n- #8366 fix(2.5.X): Backport upsert fix from #8030 \n\n### ⬆️ Security Fixes\n- #8421 #8364 #8343 #8309 chore: Update dependencies \n- [Mainly for Rootless Docker user] Fix upstream issue - root escape (details: https://wakefield.co/research/glibc-local-privilege-escalation)"
+packaged_at: 2026-12-31T10:55:48.713114186Z
 reviews:
     - id: 26539
       source:

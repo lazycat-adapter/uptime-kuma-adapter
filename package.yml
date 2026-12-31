@@ -12,4 +12,4 @@ locales:
 min_os_version: 1.5.0
 name: Uptime Kuma
 package: cloud.lazycat.app.uptime-kuma
-version: 2.5.14
+version: 2.5.15
